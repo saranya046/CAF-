@@ -1,0 +1,39 @@
+[
+    {
+        "feedback_id": 1,
+        "context_id": "cbc8ea16",
+        "version_number": 2,
+        "rating": 5,
+        "feedback_tags": [
+            "good structure"
+        ],
+        "manual_edits": false,
+        "regeneration_count": 1,
+        "time_taken": 14.86,
+        "timestamp": "2026-07-11 12:04:30"
+    },
+    {
+        "feedback_id": 2,
+        "context_id": "260610e1",
+        "version_number": 2,
+        "rating": 4,
+        "feedback_tags": [
+            "good structure"
+        ],
+        "manual_edits": false,
+        "regeneration_count": 1,
+        "time_taken": 15.23,
+        "timestamp": "2026-07-11 20:18:22"
+    },
+    {
+        "feedback_id": 3,
+        "context_id": "40d7cd38",
+        "version_number": 2,
+        "rating": 5,
+        "feedback_tags": [],
+        "manual_edits": false,
+        "regeneration_count": 1,
+        "time_taken": 17.79,
+        "timestamp": "2026-07-13 20:11:50"
+    }
+]

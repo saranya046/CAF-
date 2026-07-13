@@ -1,0 +1,202 @@
+[
+  {
+    "question_id": "restaurant_name",
+    "label": "Restaurant Name",
+    "type": "text",
+    "required": true,
+    "category": "objective"
+  },
+  {
+    "question_id": "restaurant_type",
+    "label": "Restaurant Type",
+    "type": "select",
+    "options": ["Veg", "Non-Veg", "Cafe", "Fast Food", "Multi-Cuisine", "Fine Dining", "Bakery"],
+    "required": true,
+    "category": "objective"
+  },
+  {
+    "question_id": "cuisine",
+    "label": "Cuisine",
+    "type": "checkbox",
+    "options": ["Indian", "Italian", "Chinese", "Mexican", "Continental", "Japanese", "French", "Middle Eastern", "Fusion"],
+    "required": true,
+    "category": "objective"
+  },
+  {
+    "question_id": "target_audience",
+    "label": "Target Audience",
+    "type": "select",
+    "options": ["Students", "Families", "Couples", "Office Employees", "Foodies", "Everyone"],
+    "required": true,
+    "category": "audience"
+  },
+  {
+    "question_id": "dining_style",
+    "label": "Dining Style",
+    "type": "select",
+    "options": ["Casual Dining", "Fine Dining", "Quick Service (QSR)", "Buffet", "Bistro", "Cafe Style"],
+    "required": true,
+    "category": "objective"
+  },
+  {
+    "question_id": "location",
+    "label": "Location / Address",
+    "type": "textarea",
+    "required": true,
+    "category": "objective"
+  },
+  {
+    "question_id": "opening_time",
+    "label": "Opening Time",
+    "type": "text",
+    "required": true,
+    "category": "objective"
+  },
+  {
+    "question_id": "closing_time",
+    "label": "Closing Time",
+    "type": "text",
+    "required": true,
+    "category": "objective"
+  },
+  {
+    "question_id": "special_offers_available",
+    "label": "Are there any Special Offers available?",
+    "type": "radio",
+    "options": ["Yes", "No"],
+    "required": true,
+    "category": "constraints"
+  },
+  {
+    "question_id": "special_offers",
+    "label": "Special Offer Details",
+    "type": "text",
+    "required": false,
+    "category": "constraints",
+    "conditional_parent_id": "special_offers_available",
+    "conditional_parent_value": "Yes"
+  },
+  {
+    "question_id": "signature_dishes",
+    "label": "Signature Dishes",
+    "type": "text",
+    "required": true,
+    "category": "objective"
+  },
+  {
+    "question_id": "delivery_available",
+    "label": "Is Delivery Available?",
+    "type": "radio",
+    "options": ["Yes", "No"],
+    "required": true,
+    "category": "constraints"
+  },
+  {
+    "question_id": "delivery_charge",
+    "label": "Delivery Charge ($)",
+    "type": "number",
+    "required": false,
+    "category": "constraints",
+    "conditional_parent_id": "delivery_available",
+    "conditional_parent_value": "Yes"
+  },
+  {
+    "question_id": "takeaway_available",
+    "label": "Is Take Away Available?",
+    "type": "radio",
+    "options": ["Yes", "No"],
+    "required": true,
+    "category": "constraints"
+  },
+  {
+    "question_id": "parking",
+    "label": "Parking Facility",
+    "type": "select",
+    "options": ["Yes - Free", "Yes - Paid", "Valet Parking", "No Parking"],
+    "required": true,
+    "category": "constraints"
+  },
+  {
+    "question_id": "contact_number",
+    "label": "Contact Number",
+    "type": "text",
+    "required": true,
+    "category": "objective"
+  },
+  {
+    "question_id": "website",
+    "label": "Website URL",
+    "type": "text",
+    "required": false,
+    "category": "objective"
+  },
+  {
+    "question_id": "social_media",
+    "label": "Social Media Handles",
+    "type": "text",
+    "required": false,
+    "category": "objective"
+  },
+  {
+    "question_id": "brand_tone",
+    "label": "Brand Tone",
+    "type": "select",
+    "options": ["Professional", "Friendly", "Luxury", "Casual", "Modern", "Bold", "Playful"],
+    "required": true,
+    "category": "tone"
+  },
+  {
+    "question_id": "poster_objective",
+    "label": "Poster Campaign Objective",
+    "type": "select",
+    "options": ["Promote Restaurant", "Advertise Offer", "Launch New Branch", "Promote New Dish", "Event Promotion"],
+    "required": true,
+    "category": "objective"
+  },
+  {
+    "question_id": "poster_theme",
+    "label": "Poster Theme",
+    "type": "select",
+    "options": ["Modern", "Traditional", "Luxury", "Minimal", "Colorful", "Rustic"],
+    "required": true,
+    "category": "output"
+  },
+  {
+    "question_id": "festival",
+    "label": "Festival Context",
+    "type": "select",
+    "options": ["None", "Diwali", "Christmas", "New Year", "Eid", "Thanksgiving", "Halloween", "Valentine's Day"],
+    "required": true,
+    "category": "output"
+  },
+  {
+    "question_id": "colour_preference",
+    "label": "Colour Preference",
+    "type": "text",
+    "required": false,
+    "category": "output"
+  },
+  {
+    "question_id": "call_to_action",
+    "label": "Call To Action (CTA) Text",
+    "type": "text",
+    "required": true,
+    "category": "output"
+  },
+  {
+    "question_id": "output_format",
+    "label": "Expected Output Format",
+    "type": "select",
+    "options": ["Poster", "Flyer", "Instagram Post", "Facebook Post", "Banner"],
+    "required": true,
+    "category": "output"
+  },
+  {
+    "question_id": "risk_level",
+    "label": "Sensitivity / Risk Level",
+    "type": "select",
+    "options": ["low", "medium", "high"],
+    "required": true,
+    "category": "risk"
+  }
+]

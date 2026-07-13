@@ -1,0 +1,113 @@
+[
+    {
+        "context_id": "cbc8ea16",
+        "created_at": "2026-07-11 12:00:14",
+        "updated_at": "2026-07-11 12:01:18",
+        "parent_context_id": null,
+        "data": {
+            "restaurant_name": "Spicy corner",
+            "restaurant_type": "Non-Veg",
+            "cuisine": [
+                "Indian",
+                "Continental"
+            ],
+            "dining_style": "Casual Dining",
+            "location": "ABC Main gate,Bengaluru",
+            "opening_time": "4AM",
+            "closing_time": "2AM",
+            "signature_dishes": "Chicken biriyani ,Chicken 65",
+            "contact_number": "987654321",
+            "website": "www.spiceccorner",
+            "social_media": "@spicycorner",
+            "poster_objective": "Promote Restaurant",
+            "target_audience": "Everyone",
+            "special_offers_available": "Yes",
+            "special_offers": "",
+            "delivery_available": "Yes",
+            "delivery_charge": 0.0,
+            "takeaway_available": "Yes",
+            "parking": "Yes - Free",
+            "brand_tone": "Modern",
+            "poster_theme": "Modern",
+            "festival": "None",
+            "colour_preference": "Modern",
+            "call_to_action": "Order online at www.spicecorner.com",
+            "output_format": "Poster",
+            "risk_level": "low"
+        }
+    },
+    {
+        "context_id": "260610e1",
+        "created_at": "2026-07-11 20:16:24",
+        "updated_at": "2026-07-11 20:17:06",
+        "parent_context_id": null,
+        "data": {
+            "restaurant_name": "Spice corner",
+            "restaurant_type": "Non-Veg",
+            "cuisine": [
+                "Chinese",
+                "Italian",
+                "Continental"
+            ],
+            "dining_style": "Fine Dining",
+            "location": "ABC Main Road,Bengaluru",
+            "opening_time": "4AM",
+            "closing_time": "1AM",
+            "signature_dishes": "Mutton Biriyani,Chicken 65",
+            "contact_number": "897654321",
+            "website": "www.spicycorner.com",
+            "social_media": "@spicycorner",
+            "poster_objective": "Promote Restaurant",
+            "target_audience": "Everyone",
+            "special_offers_available": "Yes",
+            "special_offers": "10% offer on weekends",
+            "delivery_available": "Yes",
+            "delivery_charge": 0.0,
+            "takeaway_available": "Yes",
+            "parking": "Yes - Free",
+            "brand_tone": "Modern",
+            "poster_theme": "Traditional",
+            "festival": "None",
+            "colour_preference": "Modern ",
+            "call_to_action": "Online order at wwwspicycorner.com",
+            "output_format": "Poster",
+            "risk_level": "low"
+        }
+    },
+    {
+        "context_id": "40d7cd38",
+        "created_at": "2026-07-13 20:07:59",
+        "updated_at": "2026-07-13 20:09:10",
+        "parent_context_id": null,
+        "data": {
+            "restaurant_name": "SpiceCorner",
+            "restaurant_type": "Non-Veg",
+            "cuisine": [
+                "Chinese",
+                "Continental"
+            ],
+            "dining_style": "Fine Dining",
+            "location": "ABC Main gate,Bengaluru ",
+            "opening_time": "4AM",
+            "closing_time": "2AM",
+            "signature_dishes": "Mutton biriyani,chicken grill,chicken biriyani",
+            "contact_number": "9876543210",
+            "website": "www.SpiceCorner.com",
+            "social_media": "@spicyCorner",
+            "poster_objective": "Promote Restaurant",
+            "target_audience": "Everyone",
+            "special_offers_available": "Yes",
+            "special_offers": "10% on weekends",
+            "delivery_available": "No",
+            "takeaway_available": "Yes",
+            "parking": "Yes - Free",
+            "brand_tone": "Modern",
+            "poster_theme": "Traditional",
+            "festival": "None",
+            "colour_preference": "Modern",
+            "call_to_action": "10% offer on online ordering",
+            "output_format": "Poster",
+            "risk_level": "low"
+        }
+    }
+]

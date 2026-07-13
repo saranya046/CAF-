@@ -1,0 +1,50 @@
+[
+    {
+        "iteration_id": 1,
+        "context_id": "cbc8ea16",
+        "parent_context_id": null,
+        "action_type": "INITIAL_SUBMIT",
+        "description": "Generated new context lineage. Name: Spicy corner",
+        "timestamp": "2026-07-11 12:00:14"
+    },
+    {
+        "iteration_id": 2,
+        "context_id": "cbc8ea16",
+        "parent_context_id": null,
+        "action_type": "CONTEXT_EDIT",
+        "description": "Context details edited. Regenerated instruction version 2.",
+        "timestamp": "2026-07-11 12:01:18"
+    },
+    {
+        "iteration_id": 3,
+        "context_id": "260610e1",
+        "parent_context_id": null,
+        "action_type": "INITIAL_SUBMIT",
+        "description": "Generated new context lineage. Name: Spice corner",
+        "timestamp": "2026-07-11 20:16:24"
+    },
+    {
+        "iteration_id": 4,
+        "context_id": "260610e1",
+        "parent_context_id": null,
+        "action_type": "CONTEXT_EDIT",
+        "description": "Context details edited. Regenerated instruction version 2.",
+        "timestamp": "2026-07-11 20:17:06"
+    },
+    {
+        "iteration_id": 5,
+        "context_id": "40d7cd38",
+        "parent_context_id": null,
+        "action_type": "INITIAL_SUBMIT",
+        "description": "Generated new context lineage. Name: SpiceCorner",
+        "timestamp": "2026-07-13 20:08:00"
+    },
+    {
+        "iteration_id": 6,
+        "context_id": "40d7cd38",
+        "parent_context_id": null,
+        "action_type": "CONTEXT_EDIT",
+        "description": "Context details edited. Regenerated instruction version 2.",
+        "timestamp": "2026-07-13 20:09:14"
+    }
+]
